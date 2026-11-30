@@ -99,7 +99,7 @@ function ClassSchedule() {
     {
       name: 'Boxeo',
       slots: [
-        { days: 'Martes y Jueves', time: '20hs' },
+        { days: 'Martes y Jueves', time: '19hs' },
       ],
     },
     {
