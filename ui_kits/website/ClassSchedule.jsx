@@ -103,12 +103,6 @@ function ClassSchedule() {
       ],
     },
     {
-      name: 'Adultos Mayores',
-      slots: [
-        { days: 'Lunes y Viernes', time: '8hs' },
-      ],
-    },
-    {
       name: 'Strong Kids',
       slots: [
         { time: 'Consultar horarios', query: true },
