@@ -109,12 +109,6 @@ function ClassSchedule() {
       ],
     },
     {
-      name: 'Pilates',
-      slots: [
-        { time: 'Consultar horarios', query: true },
-      ],
-    },
-    {
       name: 'Strong Kids',
       slots: [
         { time: 'Consultar horarios', query: true },
