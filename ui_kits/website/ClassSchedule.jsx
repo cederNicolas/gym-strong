@@ -92,9 +92,10 @@ function ClassSchedule() {
     {
       name: 'Spinning',
       slots: [
-        { days: 'Martes y Jueves', time: '18hs' },
-        { days: 'Martes, Jueves y Viernes', time: '19hs' },
-        { days: 'Sábados', time: '13:30hs' },
+        { days: 'Lunes a Viernes', time: '8:30hs' },
+        { days: 'Lunes, Miércoles y Viernes', time: '14:30hs' },
+        { days: 'Martes y Jueves', time: '16:30hs' },
+        { days: 'Martes y Jueves', time: '20:10hs' },
       ],
     },
     {
