@@ -104,6 +104,12 @@ function ClassSchedule() {
       ],
     },
     {
+      name: 'Taekwondo',
+      slots: [
+        { days: 'Miércoles y Viernes', time: '18:30 a 19:30hs' },
+      ],
+    },
+    {
       name: 'Adultos Mayores',
       slots: [
         { time: 'Consultar horarios', query: true },
